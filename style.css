@@ -1,0 +1,66 @@
+body{background-color: rgb(255, 242, 232);color: rgb(79, 66, 51);}
+h2{color: rgb(184, 71, 184);text-align: center;}
+button{background-color: rgb(125, 41, 125);color: ivory;margin-bottom: 40px;}
+
+.clear{background-color: rgb(69, 50, 29);color: white;display: flex;
+  justify-content: space-around;
+  align-items: center;}
+.section{text-align: center;background-color: rgba(165, 81, 42, 0.484);color: white; width: 24%;min-height: 200px; display: flex; flex-direction: column; justify-content: center;align-items: center; box-sizing: border-box;}
+.dream{text-align:center;}
+
+.section2{background-color: rgb(65, 45, 23);color: ivory;display: inline-block;width: 22%;}
+.section2 img{padding-left:10px;padding-top:30px;width: 70px;text-align: center;}
+.section2 h3{text-align: center;}
+.section2 p{text-align: center;}
+.features{text-align: center;}
+
+.cat{text-align: center;}
+.section3{background-color:  rgb(69, 50, 29);color: ivory;display: inline-block;width: 22%;}
+.section3 h3{text-align: center;}
+.section3 h2{text-align: center;}
+.section3 p{text-align: center;}
+.section3 button{text-align: center;}
+.Collection2{text-align: center;}
+.Collection{display: inline-block;text-align: center;}
+
+.menu{display: flex;}
+.menu-content{display: flex;background-color: ivory;text-align: center;}
+.menu-content img{width: 50%;width: 150px;}
+
+.header{text-align:center;}
+
+.chef{display: flex;}
+.section4 img{width: 100%;flex-wrap: wrap;}
+.section4{background-color: rgb(69, 50, 29);color: ivory;width: 25%;}
+.section4 h3{text-align: center;width: 100%;}
+
+form{display: inline;}
+
+.order{background-color: rgb(69, 50, 29);color:purple;}
+.order button{padding-left: 50px;padding-right: 50px;padding-top: 10px;padding-bottom: 10px;text-align: center;margin: auto;display: block;}
+
+.link{display: flex;}
+.section5{width: 50%;flex-wrap: wrap;}
+.image{text-align: center;}
+.image img{width: 100%;height: auto;display: block;}
+.card{text-align: center;}
+               
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
